@@ -1,0 +1,11 @@
+services:
+  snake-online:
+    build: .
+    env_file: .env
+    ports:
+      - "3000:3000"
+    volumes:
+      - snake_data:/app/server/data
+    restart: unless-stopped
+volumes:
+  snake_data:

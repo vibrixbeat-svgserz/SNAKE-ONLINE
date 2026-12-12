@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#080914"><title>SNAKE ONLINE</title></head>
+<body><div id="app"><canvas id="game"></canvas>
+<div class="topbar"><div class="brand"><span class="brand-mark">S</span><div><b>SNAKE<span>ONLINE</span></b><small>PREMIUM ARENA</small></div></div><div class="player"><span class="online-dot"></span><span id="playerName">PLAYER</span><b id="score">0</b></div></div>
+<div class="hud"><div class="pill"><small>ROOM</small><b id="room">LOBBY</b></div><div class="pill"><small>ONLINE</small><b id="online">1</b></div></div>
+<div class="side-actions"><button data-panel="shop" class="icon-btn" aria-label="Магазин"><img src="/icons/shop.svg"></button><button data-panel="rank" class="icon-btn" aria-label="Рейтинг"><img src="/icons/trophy.svg"></button><button data-panel="profile" class="icon-btn" aria-label="Профиль"><img src="/icons/user.svg"></button></div>
+<div id="overlay" class="overlay"><div class="welcome panel"><div class="eyebrow">MULTIPLAYER • SEASON 01</div><h1>ENTER THE<br><span>ARENA</span></h1><p>Собирай энергию. Расти. Стань легендой.</p><input id="nickname" maxlength="18" placeholder="Твой никнейм"><button id="play" class="primary">ИГРАТЬ <span>→</span></button><small class="muted">Косметические предметы • Честный рейтинг</small></div></div>
+<div id="panel" class="panel drawer hidden"><button id="closePanel" class="close">×</button><div id="panelContent"></div></div>
+<div class="bottom-hint">ДВИГАЙ ПАЛЬЦЕМ ИЛИ МЫШЬЮ ДЛЯ УПРАВЛЕНИЯ</div></div><script type="module" src="/src/main.ts"></script></body></html>
